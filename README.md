@@ -1,13 +1,6 @@
 <div align="center">
 
-# 🧠 ComputationalAI Lab
 
-### AI • Computational Science • Astrophysics • Intelligent Systems
-
-<p>
-Research-driven projects exploring the intersection of artificial intelligence,
-scientific computing, astrophysics, and scalable intelligent systems.
-</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,100:1E3A8A&height=220&section=header&text=ComputationalAI%20Lab&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
 
